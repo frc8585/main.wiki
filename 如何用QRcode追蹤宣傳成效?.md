@@ -24,8 +24,9 @@
 ![bitly_dashboard](https://user-images.githubusercontent.com/10682789/170878710-9d51aa48-3049-4853-8ef3-6b3f05ee8b44.png)
 4. 在右側的`ENTER LONG URL`中填入你的目標網址，按下下方橘色的`CREATE`  
 ![CREATE_URL](https://user-images.githubusercontent.com/10682789/170878834-3072c8d6-35d6-4802-b77d-61703cfd7dab.png)
-5. 這時你就得到追蹤連結，可以按下`Copy`複製連結
+5. 請記得修改`TITLE`至你本次活動的名稱如`111招生QR`等，並於修改後按下鍵盤`ENTER`存檔  
 (也可以在下方的`Tags`輸入標籤方便分類，或者在`CUSTOMIZE BACK-HALF`中自訂你的追蹤網址)  
+就可以按下`Copy`複製連結  
 ![URL_CREATED](https://user-images.githubusercontent.com/10682789/170879083-dd452fe2-c8bf-4bdd-859c-f043c4306458.png)
 6. 完成！你接著就可以在左邊看到曾經連線過的人數囉，點擊後也可以在中間看到更多統計數據  
 ![image](https://user-images.githubusercontent.com/10682789/170879219-167a8033-92c5-489c-9689-c9e305c48617.png)
